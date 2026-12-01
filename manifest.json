@@ -1,0 +1,47 @@
+{
+  "code": "MULTI-IFE m150304 (unmodified)",
+  "files": {
+    "tables/Tungsten2015.i304": "befe08c42d270e4c0aeeeaf03587064e4025b51f44febae911c0e1c29f3d2719",
+    "tables/Tungsten2015.i305": "3e7a4b8054a1e8d3f63926f8c45848af76835c10cb5c644576da0f74248dd396",
+    "tables/Tungsten2015.ZKEV": "573c5b6f0c228a265c2ebd2f9f895b42db3dda201b7136f29b526041be5ce794",
+    "tables/Tungsten2015.PLANCK": "cb135043ebab7aca67e73815bc74d9f680993c474337e714eabf9aec849b9898",
+    "tables/Tungsten2015.ROSS": "33bc3b1d4facbc309bd0929cfa0bb926bfe9ce6ba26bc10be656cc543fb3d285",
+    "tables/Tungsten2015.EPS": "7d0dae8bcda704b35f645c3ef6cc19e86564b7a7594f0bb7f18efe28e7afc8d6"
+  },
+  "designs": {
+    "351nm": {
+      "source_run": "experiments/runs/20261201-145015-x_351_220",
+      "rhoR_max_g_cm2": 0.9951,
+      "label": "measured (our scorer, scoring zoning, 1 run; organizers re-run)",
+      "t_at_max_ns": 16.631,
+      "laser_incident_MJ": 0.99646,
+      "laser_absorbed_MJ": 0.60126,
+      "budget_MJ": 1.0,
+      "pmax_TW": 260.002,
+      "fort12_sha256": "35ae03977b408d06f76ab39e6a22fe8f52b8c57b20e4468fd9182d01a4b85b1c"
+    },
+    "527nm": {
+      "source_run": "experiments/runs/20261201-142637-t_527_017",
+      "rhoR_max_g_cm2": 0.9256,
+      "label": "measured (our scorer, scoring zoning, 1 run; organizers re-run)",
+      "t_at_max_ns": 16.146,
+      "laser_incident_MJ": 1.4927,
+      "laser_absorbed_MJ": 0.7017,
+      "budget_MJ": 1.5,
+      "pmax_TW": 319.997,
+      "fort12_sha256": "36b3087f6061785a7f2984688bc0e91b906601eb1d9dace444fc07d4bce68af2"
+    },
+    "1053nm": {
+      "source_run": "experiments/runs/20261201-143842-t_1053_021",
+      "rhoR_max_g_cm2": 0.6233,
+      "label": "measured (our scorer, scoring zoning, 1 run; organizers re-run)",
+      "t_at_max_ns": 16.82,
+      "laser_incident_MJ": 1.9914,
+      "laser_absorbed_MJ": 0.49875,
+      "budget_MJ": 2.0,
+      "pmax_TW": 320.003,
+      "fort12_sha256": "ed305cf87935a298d351bada1a4c3431e41f6501eba44e501315e681c22d42f9"
+    }
+  },
+  "W_table_source": "Zenodo MULTI-3D.2026.2 (doi:10.5281/zenodo.21514501), mat_W-1.0, MIT licence"
+}
